@@ -4,6 +4,8 @@ Desenvolvedor full stack em Nova Odessa, SP. Trabalhei mais de dez anos em produ
 
 **Busco uma vaga de desenvolvedor full stack júnior ou pleno.**
 
+**[Veja meu portfólio e teste os projetos](https://gflorencio97.github.io/meu-portf-lio/)**
+
 ## O que já desenvolvi
 
 - **Minuta:** grava reuniões, transcreve, identifica quem falou e escreve a ata com IA 100% local. Python, FastAPI, React e Electron.
