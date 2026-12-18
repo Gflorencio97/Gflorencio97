@@ -1,16 +1,29 @@
-## Hi there 👋
+# Gabriel Florêncio
 
-I'm an **aspiring Web Developer** and IT enthusiast based in **Nova Odessa, Brazil**.
+Desenvolvedor full stack em Nova Odessa, SP. Trabalhei mais de dez anos em produção e logística, e hoje desenvolvo os sistemas internos de uma indústria de autopeças.
 
-I enjoy understanding how things work and solving problems, whether it's by building code solutions or providing technical support.
+**Busco uma vaga de desenvolvedor full stack júnior ou pleno.**
 
-My main tech stack currently includes **JavaScript**, **PHP**, and **Laravel**. My favorite tools are **VS Code** and **Git/GitHub**.
+## O que já desenvolvi
 
-I'm always building new projects to learn. Check out my repositories to see my progress!
+- **Minuta:** grava reuniões, transcreve, identifica quem falou e escreve a ata com IA 100% local. Python, FastAPI, React e Electron.
+- **Planejamento da produção:** simula pedidos, aponta gargalos e programa lotes em gráfico de Gantt. React, TypeScript e FastAPI.
+- **Help desk multiempresa:** chamados com SLA, inventário de ativos e login com conta Microsoft. React, Fastify, Prisma e PostgreSQL.
+- **Controle de ferramentas:** acompanha a vida útil e o custo de cada ferramenta de usinagem. React, Fastify, Prisma e PostgreSQL.
 
-**Fun Facts:**
+Esses sistemas são de uso interno, por isso o código não está aberto aqui.
 
-* 🎮 In my free time, I love playing video games and watching movies/TV series.
-* 🌍 I speak **English**, **Italian**, and **Spanish**, and I'm currently learning **French**.
-* 💍 I'm in love with my beautiful girlfriend and big fan of Pop Culture, especially **The Lord of the Rings** and **Japanese culture**.
-* 🐶 I have a completely crazy **Siberian Husky**.
+## Tecnologias
+
+- **Front-end:** React, TypeScript, JavaScript, Tailwind CSS
+- **Back-end:** Node.js (Fastify, Express), Python (FastAPI, Django)
+- **Banco de dados:** PostgreSQL, SQLite
+- **Infraestrutura:** Windows Server, Docker, Microsoft Entra ID
+
+Curso Engenharia de Software na Estácio. Falo português, inglês avançado (C1) e italiano básico.
+
+Fora do trabalho: videogames, O Senhor dos Anéis e um husky siberiano completamente maluco.
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/gabriel-flor%C3%AAncio) | [florencioga1997@gmail.com](mailto:florencioga1997@gmail.com)
